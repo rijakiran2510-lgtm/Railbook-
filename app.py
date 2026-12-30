@@ -7,7 +7,7 @@ from functools import wraps
 from flask import Flask, jsonify, request, send_from_directory
 from werkzeug.security import generate_password_hash, check_password_hash
 
-from database import db, init
+from backend.database import db, init
 
 ROOT = Path(__file__).resolve().parent.parent
 
