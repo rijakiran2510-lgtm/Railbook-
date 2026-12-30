@@ -1,0 +1,13 @@
+import sys
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BACKEND = os.path.join(ROOT, "backend")
+
+if BACKEND not in sys.path:
+    sys.path.insert(0, BACKEND)
+
+from app import app as application
+
+app = application
+handler = application
